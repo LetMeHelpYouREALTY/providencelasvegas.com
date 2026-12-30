@@ -127,21 +127,6 @@ export default function NeighborhoodsPage() {
             subtitle="Common questions about Providence neighborhoods and finding the right community"
           />
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Providence is one of Las Vegas's best master-planned communities. With 27
-                neighborhoods, each with its own character and amenities, there's a fit for every
-                buyer. I know Providence inside and out—from HOA resale to Design Review—and I'm
-                here to help you find the right neighborhood and the right home."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, BHHS Nevada Properties
-              </cite>
-            </div>
-          </section>
-
           {/* CTA */}
           <section className="text-center bg-blue-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
             <SectionMedia

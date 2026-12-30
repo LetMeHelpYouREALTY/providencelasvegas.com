@@ -170,40 +170,6 @@ export default function MarketUpdatePage() {
             </div>
           </section>
 
-          {/* Expert Analysis */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <SectionMedia
-              imageKey="hero-market-insights"
-              heading="Dr. Jan Duffy's Expert Analysis"
-            />
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-r-xl p-8">
-              <div className="prose prose-lg max-w-none text-slate-700">
-                <p>
-                  &quot;The sourced snapshot is a valley sold median of {marketStats.lasVegas.medianPriceFormatted}
-                  and 89166 list prices at {marketStats.zip89166.medianListPriceFormatted}. That gap is the
-                  whole job in Providence: price the village, not the county.&quot;
-                </p>
-                <p>
-                  {marketStats.zip89166.daysOnMarket} median list days and{" "}
-                  {marketStats.zip89166.activeListings} actives mean buyers have choices and sellers need
-                  accurate pricing. <strong>Berkshire Hathaway HomeServices</strong> marketing still
-                  matters—exposure without a neighborhood CMA does not.
-                </p>
-              </div>
-              <div className="mt-6 flex items-center">
-                <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-lg mr-4">
-                  JD
-                </div>
-                <div>
-                  <div className="font-bold text-slate-900">Dr. Jan Duffy</div>
-                  <div className="text-slate-500 text-sm">
-                    REALTOR® | Berkshire Hathaway HomeServices Nevada Properties
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
           {/* What This Means */}
           <section className="mb-16 max-w-5xl mx-auto">
             <SectionMedia

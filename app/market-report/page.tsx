@@ -173,14 +173,6 @@ export default function MarketReportPage() {
               imageKey="hero-market-insights"
               heading="Expert Market Analysis"
             />
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-6">
-                "Southern Nevada's August 2026 sold median is $475,000, down 1% from a year earlier. ZIP 89166 list prices sit higher than the valley sold median, so Providence pricing needs a neighborhood CMA—not a valley average."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
-            </div>
 
             <div className="mt-8 grid md:grid-cols-2 gap-6">
               <div className="bg-white border border-slate-200 rounded-lg p-6">

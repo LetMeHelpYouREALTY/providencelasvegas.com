@@ -161,12 +161,6 @@ export default function SellersPage() {
           </div>
         </PageHero>
         <div className="container mx-auto px-4 pt-12">
-          <div className="max-w-2xl mx-auto bg-slate-50 rounded-xl p-6 border-l-4 border-blue-600 mb-12">
-            <blockquote className="text-slate-700 italic">
-              &quot;Pricing is everything. I&apos;ve seen overpriced homes sit for months while well-priced listings get multiple offers in weeks. My job is to get you the highest net—and that starts with getting the price right.&quot;
-            </blockquote>
-            <cite className="text-slate-900 font-semibold not-italic block mt-2">— Dr. Jan Duffy, BHHS Nevada Properties</cite>
-          </div>
 
           <RealScoutListings />
           <CalendlyAfterListings />
@@ -325,26 +319,6 @@ export default function SellersPage() {
                 </p>
                 <span className="text-blue-600 font-semibold text-sm">Learn More →</span>
               </Link>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <SectionMedia
-              imageKey="section-selling"
-              heading="Expert Selling Advice"
-            />
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Pricing your home correctly from day one is the single most important factor in
-                getting top dollar. Overpriced homes sit on the market, and every day on market costs 
-                you money—both in carrying costs and buyer perception. That's why I use comprehensive 
-                market analysis and my experience serving Providence Las Vegas since 2008 to price homes right 
-                the first time. The result? My listings typically sell within 2% of asking price."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, BHHS Nevada Properties | Serving Providence Las Vegas Since 2008
-              </cite>
             </div>
           </section>
 

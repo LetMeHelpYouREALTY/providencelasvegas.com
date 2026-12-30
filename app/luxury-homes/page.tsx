@@ -67,7 +67,7 @@ const premiumNeighborhoods = [
     name: "Auburn & Bradford",
     slug: "auburn-bradford",
     description:
-      "Established Providence neighborhood with mature landscaping and a mix of floor plans. Great value for premium living.",
+      "Providence neighborhood with mature landscaping and a mix of floor plans. Great value for premium living.",
     features: ["Mature landscaping", "Varied floor plans", "HOA-maintained streets", "Three parks access"],
   },
 ];
@@ -168,21 +168,6 @@ export default function LuxuryHomesPage() {
                   </div>
                 );
               })}
-            </div>
-          </section>
-
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                &quot;Providence offers exceptional value for buyers seeking premium living at accessible 
-                prices. Oxford Commons and Saratoga Highlands attract discerning buyers who want 
-                custom upgrades and move-in ready luxury. I&apos;ve helped hundreds of families find their 
-                perfect Providence home—every transaction receives my full attention and the 
-                complete resources of Berkshire Hathaway HomeServices.&quot;
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, BHHS Nevada Properties | Serving Providence Las Vegas Since 2008
-              </cite>
             </div>
           </section>
 

@@ -98,7 +98,7 @@ export default function ProvidencePage() {
             />
             <p className="text-slate-700 mb-6 max-w-2xl">
               All Providence Las Vegas residents have access to three community parks. Each park
-              offers amenities for families, fitness, and outdoor recreation in Providence.
+              offers amenities for fitness and outdoor recreation in Providence.
             </p>
             <ul className="space-y-4 text-slate-700">
               {providenceCommunity.parks.map((park) => (
