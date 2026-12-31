@@ -788,7 +788,7 @@ const faqLibrary: Record<string, FAQItem[]> = {
     {
       question: "Where can I read Dr. Jan Duffy's Google reviews?",
       answer:
-        "Search 'Dr. Jan Duffy Berkshire Hathaway' on Google to find her Google Business Profile. You can read 200+ reviews from satisfied clients. Click through to leave your own review after working with Dr. Jan.",
+        "Search 'Dr. Jan Duffy Berkshire Hathaway' on Google to find her Google Business Profile. Click through to leave your own review after working with Dr. Jan.",
     },
   ],
 
